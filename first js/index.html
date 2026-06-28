@@ -1,0 +1,77 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+    </head>
+    <body>
+        <!-- start head -->
+        <div class="cruds">
+            <div class="header">
+                <h1 class="head_title">CRUDS</h1>
+                <h3 class="head_title2">product management system</h3>
+            </div>
+
+            <div class="container_input">
+                <input type="text" class="input_title" placeholder="Title" id="title">
+
+                <div class="cont_short">
+
+                    <input onkeyup="GetTotal()" type="number" class="input_price" placeholder="price" id="price">
+                    <input onkeyup="GetTotal()" type="number" class="taxes" placeholder="taxes" id="taxes" >
+                    <input onkeyup="GetTotal()" type="number" class="ads" placeholder="ads" id="ads">
+                    <input onkeyup="GetTotal()" type="number" class="discount" placeholder="discount" id="discount" >
+                    <small class="total" id="total">0</small>
+                </div>
+                <div class="tow_row">
+                    <input type="number" name="" id="count" placeholder="count">
+                    <input type="text" name="" id="category" placeholder="category">
+                    <button class="btn_creat" id="btn_creat">creat</button>     
+                    <input onkeyup="Search(this.value)" type="text" id="search" placeholder="search">
+
+                </div>
+                <div class="cont_search">
+                    <button onclick="GetSearchMode(this.id)" id="by_title">search by title</button>
+                    <button onclick="GetSearchMode(this.id)" id="by_category">search by category</button>
+
+                </div>
+                <div id="cont_delets">
+                    <!-- <button class="delet">delet</button> -->
+                </div>
+
+
+                <!-- end head -->
+
+
+
+
+            </div>
+
+            <!-- /* start table */ -->
+                    <table>
+                            <tr>
+                                <th>id</th>
+                                <th>title</th>
+                                <th>price</th>
+                                <th>taxes</th>
+                                <th>ads</th>
+                                <th>discount</th>
+                                <th>total</th>
+                                <th>count</th>
+                                <th>category</th>
+                                <th>delete</th>
+                                <th>update</th>
+                            </tr>
+                            <tbody id="tbody">  
+                                
+                            </tbody>
+                        </table>
+                    <!-- /* end table */ -->
+
+
+        </div>
+        <script src="index.js"></script>
+    </body>
+    </html>     
